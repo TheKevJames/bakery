@@ -34,7 +34,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - run: brew install ripgrep
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 26.14.0
       - run: npm install -g "@earendil-works/pi-coding-agent@${pi_version}"
